@@ -1,0 +1,27 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+	android:gravity="center"
+    android:orientation="vertical">
+	<ImageView
+		android:layout_width="300dp"
+		android:layout_height="300dp"
+		android:src="@drawable/iconr"
+		android:layout_gravity="center"/>
+	<TextView
+		android:textColor="#000000"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="آموزش مبتدی حل مکعب روبیک"
+		android:textStyle="bold"
+		android:textSize="25dp"
+		android:layout_gravity="center"/>
+    <TextView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="سازنده:شایان اسحاقی"
+		android:textSize="16dp"
+		android:textStyle="italic"
+		android:layout_gravity="center"/>
+	
+</LinearLayout>
