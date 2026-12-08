@@ -23,6 +23,7 @@ public class amozesh2 extends Activity
 		TextView tv5=(TextView) findViewById(R.id.tv5);
 		SharedPreferences sp=getSharedPreferences("setting",MODE_PRIVATE);
 		
+		tv.setTextSize(10+sp.getInt("fs",89));
 		tv1.setTextSize(sp.getInt("fs",89));
 		tv2.setTextSize(sp.getInt("fs",89));
 		tv3.setTextSize(sp.getInt("fs",89));

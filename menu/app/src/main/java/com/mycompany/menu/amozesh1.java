@@ -34,6 +34,7 @@ public class amozesh1 extends Activity
 		amm1.setTypeface(tf1);
 		tv2.setTypeface(tf2);
 		amm1.setTextSize(10+sp.getInt("fs",89));
+			Log.w("amm1size=",(""+10+sp.getInt("fs",89)));
 		}catch(Exception e){
 			e.printStackTrace();
 		}

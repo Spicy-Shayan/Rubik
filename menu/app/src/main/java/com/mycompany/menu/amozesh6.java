@@ -27,6 +27,7 @@ public class amozesh6 extends Activity
 		tv2.setTypeface(tf2);
 		tv3.setTypeface(tf2);
 		
+		tv.setTextSize(10+sp.getInt("fs",89));
 		tv2.setTextSize(sp.getInt("fs",89));
 		tv3.setTextSize(sp.getInt("fs",89));
 		}catch(Exception e){

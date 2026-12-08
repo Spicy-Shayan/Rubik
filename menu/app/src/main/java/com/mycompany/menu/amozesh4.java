@@ -25,6 +25,7 @@ public class amozesh4 extends Activity
 		try{TextView amm1=(TextView) findViewById(R.id.amm1);
 		Typeface tf1=Typeface.createFromAsset(getAssets(),"irannast.ttf");
 		amm1.setTypeface(tf1);
+		amm1.setTextSize(10+sp.getInt("fs",89));
 		}catch(Exception e){
 			e.printStackTrace();
 		}
