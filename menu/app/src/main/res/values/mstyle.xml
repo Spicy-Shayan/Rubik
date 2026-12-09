@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+	<resources>
+		<style name="h" parent="android:Widget.Button">
+			<item name="android:elevation">150px</item>
+			<item name="android:background">@drawable/amoozeshes</item>
+		</style>
+	</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:background="@drawable/bgr2"
+	android:gravity="center">
+
+	<include
+		layout="@layout/toolbar"/>
+	<LinearLayout
+		android:orientation="vertical"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent">
+	<Button
+		android:text="شروع برنامه"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center_horizontal"
+		android:layout_marginTop="30dp"
+		android:background="@drawable/start_button"
+		android:id="@+id/b1"/>
+
+	<Button
+		android:text="درباره ما"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:layout_marginTop="100sp"
+		android:background="@drawable/start_button"
+		android:id="@+id/b2"/>
+	
+	<Button
+		android:text="تایمر"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:layout_marginTop="100sp"
+		android:background="@drawable/start_button"
+		android:id="@+id/timer"/>
+
+	<Button
+		android:id="@+id/bset"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginTop="100dp"
+		android:layout_marginBottom="30dp"
+		android:background="@drawable/about_button"
+		android:text="تنظیمات"
+		android:layout_gravity="center_horizontal"/>
+
+</LinearLayout>
+</LinearLayout>
+

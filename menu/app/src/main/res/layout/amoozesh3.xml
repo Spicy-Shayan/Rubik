@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:orientation="vertical"
+	android:background="@drawable/bg_style">
+	
+	<ScrollView
+		android:layout_width="fill_parent"
+		android:layout_height="match_parent">
+
+		<LinearLayout
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:orientation="vertical"
+			android:background="@drawable/bg_style">
+	<include
+		layout="@layout/toolbar_amoozesh"/>
+	<TextView
+		android:textColor="#000000"
+		android:id="@+id/amm1"
+		android:text='ساختن “صلیب سفید” در وجه بالا'
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"
+		android:gravity="center"
+		android:layout_marginTop="10sp"
+		android:textSize="25sp"/>
+
+	<TextView
+		android:textColor="#000000"
+		android:id="@+id/tv1"
+		android:layout_marginTop="20sp"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:text="اولین قدم، ساختن یک صلیب با رنگ سفید در وجه بالایی مکعب است. رنگ‌های کناری این صلیب باید با رنگ قطعات مرکزی وجه‌های کناری هم‌خوان باشند.&#10;1.پیدا کردن قطعات لبه‌ای سفید: به دنبال قطعاتی باشید که یک طرفشان سفید و طرف دیگرشان یکی از رنگ‌های وجه‌های مرکزی (قرمز، آبی، نارنجی، سبز) است.&#10;2.قرار دادن قطعات لبه‌ای سفید: مکعب را طوری در دست بگیرید که وجه سفید در بالا قرار گیرد.یکی از قطعات لبه‌ای سفید را پیدا کنید (مثلاً قطعه سفید-قرمز).این قطعه را طوری بچرخانید و جابجا کنید که در وجه بالا، کنار قطعه مرکزی سفید قرار بگیرد و رنگ قرمزش روبروی قطعه مرکزی قرمز باشد.&#10;نکته: برای این کار ممکن است لازم باشد وجه‌های کناری را بچرخانید. اگر قطعه سفید-قرمز در لایه پایینی قرار دارد، ابتدا آن را به سمت وجه مرکزی سفید بیاورید و سپس بچرخانید تا رنگ قرمزش با مرکز قرمز هماهنگ شود. اگر قطعه در لایه وسطی قرار دارد، ممکن است لازم باشد آن را به لایه پایینی ببرید و سپس مراحل بالا را انجام دهید.&#10;3.این کار را برای هر چهار قطعه لبه‌ای سفید (سفید-قرمز، سفید-آبی، سفید-نارنجی، سفید-سبز) تکرار کنید. &#10;4.نتیجه: در پایان این مرحله، باید یک صلیب سفید در وجه بالا داشته باشید که رنگ‌های کناری آن با مراکز وجه‌های کناری هم‌رنگ باشند."
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"/>
+	<ImageView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center_horizontal"
+		android:src="@drawable/gusheh"
+		android:layout_marginBottom="10sp"/>
+
+</LinearLayout>
+	</ScrollView>
+</LinearLayout>

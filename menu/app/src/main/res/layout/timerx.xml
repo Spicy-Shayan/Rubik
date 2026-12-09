@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:background="@drawable/timerbg">
+
+	<Button
+		android:layout_alignParentTop="true"
+		android:rotation="90"
+		android:layout_width="200dp"
+		android:layout_height="150dp"
+		android:text="دست چپ"
+		android:layout_marginTop="50dp"
+		android:layout_gravity="top"
+		android:background="@drawable/handsbsty"
+		android:id="@+id/lh"/>
+
+	<Button
+		android:id="@+id/rh"
+		android:layout_alignParentBottom="true"
+		android:rotation="90"
+		android:layout_marginBottom="50dp"
+		android:layout_width="200dp"
+		android:layout_height="150dp"
+		android:layout_gravity="bottom"
+		android:background="@drawable/handsbsty"
+		android:text="دست راست"/>
+
+	<ImageView
+		android:id="@+id/lamp_right"
+		android:layout_marginTop="125dp"
+		android:layout_alignParentTop="true"
+		android:background="@drawable/hands_circle"
+		android:layout_width="45dp"
+		android:layout_height="45dp"
+		android:layout_toRightOf="@id/lh"/>
+
+	<ImageView
+		android:id="@+id/lamp_left"
+		android:layout_marginBottom="125dp"
+		android:layout_alignParentBottom="true"
+		android:background="@drawable/hands_circle"
+		android:layout_width="45dp"
+		android:layout_height="45dp"
+		android:layout_toRightOf="@id/lh"/>
+
+	<LinearLayout
+		android:gravity="center"
+		android:layout_width="fill_parent"
+		android:layout_height="fill_parent">
+		
+		<Button
+			android:layout_width="150px"
+			android:layout_height="wrap_content"
+			android:id="@+id/rmvrecordb"
+			android:text="پاک کردن تمام رکورد ها"
+			android:background="@drawable/clearhistorybsty"
+			android:rotation="90"/>
+		
+		<Button
+			android:layout_width="150px"
+			android:layout_height="wrap_content"
+			android:id="@+id/recordb"
+			android:text="ثبت رکورد"
+			android:background="@drawable/recordsabtsty"
+			android:rotation="90"/>
+	<Button
+		android:layout_width="150px"
+		android:layout_height="wrap_content"
+		android:id="@+id/resetb"
+		android:text="reset"
+		android:background="@drawable/resetbsty"
+		android:rotation="90"/>
+		<Chronometer
+			android:background="@drawable/chrnmtrsty"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:rotation="90"
+			android:id="@+id/chrnmtr2"/>
+		<TextView
+			android:background="@drawable/recordtvsty"
+			android:textStyle="bold"
+			android:text="رکورد شما"
+			android:layout_width="wrap_content"
+			android:layout_height="65px"
+			android:gravity="center"
+			android:rotation="90"
+			android:id="@+id/record_tv"/>
+		<ImageView
+			android:id="@+id/lamp_middle"
+			android:background="@drawable/hands_circle"
+			android:layout_width="45dp"
+			android:layout_height="45dp"/>
+	</LinearLayout>
+
+</RelativeLayout>
+

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	>
+	
+<LinearLayout
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:background="@drawable/bgr2">
+	<include layout="@layout/toolbar"/>
+		<Button
+			style="@style/h"
+			android:id="@+id/b3"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="30dp"
+			
+			android:text="آموزش اول"
+			android:layout_gravity="center_horizontal"/>
+
+		<Button
+			android:id="@+id/b4"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="30dp"
+			android:background="@drawable/amoozeshes"
+			android:text="آموزش دوم"
+			android:layout_gravity="center_horizontal"/>
+
+		<Button
+			android:id="@+id/b5"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="30dp"
+			style="@style/h"
+			android:text="آموزش سوم"
+			android:layout_gravity="center_horizontal"/>
+
+		<Button
+			android:id="@+id/b6"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="30dp"
+			android:background="@drawable/amoozeshes"
+			android:text="آموزش چهارم"
+			android:layout_gravity="center_horizontal"/>
+
+		<Button
+			android:id="@+id/b7"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="30dp"
+			android:background="@drawable/amoozeshes"
+			android:text="آموزش پنجم"
+			android:layout_gravity="center_horizontal"/>
+
+		<Button
+			android:id="@+id/b8"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="30dp"
+			android:background="@drawable/amoozeshes"
+			android:gravity="center"
+			android:text="آموزش ششم"
+			android:layout_gravity="center_horizontal"/>
+
+		<Button
+			android:id="@+id/b9"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="30dp"
+			android:background="@drawable/amoozeshes"
+			android:text="آموزش هفتم"
+			android:layout_gravity="center_horizontal"/>
+
+</LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:orientation="vertical"
+	android:background="@drawable/bgsetting">
+
+	<include layout="@layout/toolbar"/>
+	
+	<TextView
+		android:textColor="#000000"
+		android:text="فونت"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center_horizontal"
+		android:textStyle="bold"
+		android:textSize="30dp"/>
+
+	<LinearLayout
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"
+		android:gravity="center_horizontal"
+		android:layout_marginTop="15dp">
+
+		<Button
+			android:id="@+id/fo1"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="فونت یکان"
+			android:background="@drawable/font_yekan_button"/>
+
+		<Button
+			android:id="@+id/fo2"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="فونت دست نویس"
+			android:layout_marginStart="40dp"
+			android:background="@drawable/font_dast_nevis_button"/>
+
+	</LinearLayout>
+    <TextView
+		android:textColor="#000000"
+        android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center_horizontal"
+		android:textSize="16dp"
+		android:layout_marginTop="5dp"
+		android:id="@+id/fofa"
+		android:text="فونت فعال:فونت یک"/>
+
+	<TextView
+		android:textColor="#000000"
+		android:layout_marginTop="50dp"
+		android:layout_marginBottom="15dp"
+		android:gravity="center"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:textSize="30dp"
+		android:textStyle="bold"
+		android:text="اندازه فونت"/>
+	<SeekBar
+		android:min="9"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"
+		android:id="@+id/font_ssb"/>
+	
+	<TextView
+		android:textColor="#000000"
+		android:id="@+id/test_fsizeint"
+		android:gravity="center"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:textSize="20dp"
+		android:text="اندازه فونت"/>
+	
+	<TextView
+		android:textColor="#000000"
+		android:id="@+id/test_fsize"
+		android:gravity="center"
+		android:layout_width="match_parent"
+		android:layout_height="80dp"
+		android:textSize="20dp"
+		android:text="متن آزمایشی"/>
+	
+	<Button
+		android:padding="5dp"
+		android:layout_margin="15dp"
+		android:layout_gravity="center"
+		android:id="@+id/dfb"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="اندازه پیش فرض"
+		android:background="@drawable/font_yekan_button"/>
+	</LinearLayout>
+
