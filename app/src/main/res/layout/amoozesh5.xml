@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:orientation="vertical"
+	android:background="@drawable/bg_style">
+<include 
+	layout="@layout/toolbar_amoozesh"/>
+<ScrollView 
+	android:layout_width="fill_parent"
+	android:layout_height="wrap_content">
+<LinearLayout
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:orientation="vertical"
+	android:background="@drawable/bg_style">
+	
+	<TextView
+		android:textColor="#000000"
+		android:id="@+id/tv1"
+		android:text="ساختن “صلیب زرد” در وجه بالا"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"
+		android:gravity="center"
+		android:layout_marginTop="10sp"
+		android:textSize="25sp"/>
+
+	<TextView
+		android:textColor="#000000"
+		android:id="@+id/tv2"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:text="حالا باید در وجه بالا یک صلیب زرد بسازید. وجه بالا (زرد) را نگاه کنید. چند حالت وجود دارد:&#10;1.یک نقطه زرد در مرکز: هیچ قطعه زرد دیگری در وجه بالا نیست."
+		android:layout_marginTop="20sp"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"/>
+
+	<ImageView
+		android:layout_marginTop="16dp"
+		android:layout_marginBottom="16dp"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:src="@drawable/noghteh"
+		android:layout_gravity="center_horizontal"/>
+
+	<TextView
+		android:textColor="#000000"
+		android:id="@+id/tv3"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:text="2.یک حرف L کوچک زرد: دو قطعه لبه‌ای زرد در کنار هم (مانند حرف L) وجود دارند."/>
+	<ImageView
+		android:layout_marginTop="16dp"
+		android:layout_marginBottom="16dp"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:src="@drawable/dal"
+		android:layout_gravity="center_horizontal"/>
+	<TextView
+		android:textColor="#000000"
+		android:id="@+id/tv4"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:text="3.یک خط افقی زرد: دو قطعه لبه‌ای زرد روبروی هم (مانند خط) وجود دارند."/>
+	<ImageView
+		android:layout_marginTop="16dp"
+		android:layout_marginBottom="16dp"
+		android:layout_width="200dp"
+		android:layout_height="200dp"
+		android:src="@drawable/khat"
+		android:layout_gravity="center_horizontal"/>
+	<TextView
+		android:textColor="#000000"
+		android:id="@+id/tv5"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:text="4.یک صلیب زرد: شما قبلاً موفق شده‌اید صلیب زرد را بسازید!"/>
+	<ImageView
+		android:layout_marginTop="16dp"
+		android:layout_marginBottom="16dp"
+		android:layout_width="200dp"
+		android:layout_height="200dp"
+		android:src="@drawable/zarbzard"
+		android:layout_gravity="center_horizontal"/>
+	<TextView
+		android:textColor="#000000"
+		android:id="@+id/tv6"
+		android:layout_marginBottom="16dp"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:text="اگر نقطه دارید: مکعب را طوری بگیرید که وجه زرد بالا باشد. الگوریتم زیر را یک بار انجام دهید:&#10;F,R,U,R’,U’,F’&#10;حالا باید حالت حرف L را ببینید.&#10;اگر حالت حرف L دارید: مکعب را طوری بگیرید که حرف L در گوشه بالا سمت چپ صفحه جلویی باشد. الگوریتم بالا:&#10;F,R,U,R’,U’,F’&#10;را دوباره انجام دهید.حالا باید حالت خط را ببینید.&#10;اگر حالت خط دارید: مکعب را طوری بگیرید که خط افقی باشد. الگوریتم بالا&#10;F,R,U,R’,U’,F’&#10;&#10;F,R,U,R’,U’,F’&#10;را دوباره انجام دهید.حالا باید صلیب زرد را ببینید!&#10;نتیجه: در پایان این مرحله، یک صلیب زرد در وجه بالا خواهید داشت."/>
+
+</LinearLayout>
+</ScrollView>
+</LinearLayout>

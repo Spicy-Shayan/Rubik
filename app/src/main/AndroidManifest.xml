@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.mycompany.menu" >
+
+	<uses-permission android:name="android.permission.INTERNET"/>
+	<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+	
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/iconr"
+        android:label="آموزش حل مبتدی روبیک"
+        android:theme="@style/AppTheme"
+		android:resizeableActivity = "true">
+        <activity
+            android:name=".splasht">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+		<activity
+			android:name=".main2"
+			android:label="آموزش ها">
+		</activity>
+		<activity
+			android:name=".main3"
+			android:label="درباره ما">
+		</activity>
+		<activity
+			android:name=".amozesh1"
+			android:label="آموزش اول">
+		</activity>
+		<activity
+			android:name=".amozesh2"
+			android:label="آموزش دوم">
+		</activity>
+		<activity
+			android:name=".amozesh3"
+			android:label="آموزش سوم">
+		</activity>
+		<activity
+			android:name=".amozesh4"
+			android:label="آموزش چهارم">
+		</activity>
+		<activity
+			android:name=".amozesh5"
+			android:label="آموزش پنجم">
+		</activity>
+		<activity
+			android:name=".amozesh6"
+			android:label="آموزش ششم">
+		</activity>
+		<activity
+			android:name=".amozesh7"
+			android:label="آموزش هفتم">
+		</activity>
+		<activity
+			android:name=".MainActivity"
+			android:label="آموزش حل مبتدی روبیک">
+		</activity>
+		<activity
+			android:name=".settingj"
+			android:label="تنظیمات">
+		</activity>
+		<activity
+			android:name=".timer"
+			android:label="تایمر">
+		</activity>
+		<activity
+			android:name="com.adivery.sdk.networks.adivery.AdActivity"
+			android:label="ad">
+		</activity>
+    </application>
+
+</manifest>

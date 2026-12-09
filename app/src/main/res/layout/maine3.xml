@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:gravity="center"
+	android:background="@drawable/amatuer"
+	android:orientation="vertical">
+
+	<include layout="@layout/toolbar"/>
+	
+	<LinearLayout
+		android:gravity="center"
+		android:orientation="vertical"
+		android:layout_width="fill_parent"
+		android:layout_height="fill_parent">
+	<TextView
+		android:textColor="#ffffff"
+		android:textStyle="bold"
+		android:textSize="20sp"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:text="سازنده:شایان اسحاقی"/>
+
+	<TextView
+		android:textColor="#ffffff"
+		android:textStyle="bold"
+		android:textSize="20sp"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:layout_marginTop="60sp"
+		android:text="نسخه: 1.6.3 Beta"/>
+
+	<TextView
+		android:id="@+id/idtv"
+		android:textColor="#ffffff"
+		android:textStyle="bold"
+		android:textSize="20sp"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:layout_marginTop="60sp"
+		android:text=" ارتباط با ما و پشتیبانی در شاد:&#10;@Shayan_Eshaghi_Spicy"
+		android:gravity="center"/>
+	
+	<TextView
+		android:id="@+id/webtext"
+		android:textColor="#FF0F00"
+		android:textStyle="bold"
+		android:textSize="20sp"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center"
+		android:layout_marginTop="60sp"
+		android:text="وبسایت رسمی برنامه:&#10;https://cube-app.spicy-shayan-eshaghi.workers.dev"
+		android:gravity="center"/>
+</LinearLayout>
+</LinearLayout>

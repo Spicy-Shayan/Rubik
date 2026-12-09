@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+	android:background="#F5E68E">
+	<include
+		layout="@layout/toolbar_amoozesh"/>
+	<ScrollView
+		android:layout_width="fill_parent"
+		android:layout_height="match_parent">
+
+		<LinearLayout
+			android:layout_width="fill_parent"
+			android:layout_height="wrap_content"
+			android:orientation="vertical"
+			android:background="@drawable/bg_style">
+			
+		<TextView
+			android:textColor="#000000"
+		android:id="@+id/tv"
+		android:text="انواع حرکت"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"
+		android:gravity="center"
+		android:layout_marginTop="10sp"
+		android:textSize="25sp"/>
+
+		<TextView
+			android:textColor="#000000"
+		android:id="@+id/tv1"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:text="در ادامه،برای اجرا فرمول ها باید بدانید که هر علامت چه معنی دارد و باید کجا را بچرخانید. انواع حرکت:"
+		android:layout_marginTop="20sp"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"/>
+		<TextView
+			android:textColor="#000000"
+		android:id="@+id/tv2"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:typeface="serif"
+		android:layout_marginTop="16dp"
+		android:text="R(Right):وجه راست را نود درجه جهت عقربه های ساعت بچرخانید.&#10;L(Left):وجه چپ را نود درجه جهت عقربه های ساعت بچرخانید.&#10;U(Up):وجه بالا را نود درجه جهت عقربه های ساعت بچرخانید.&#10;D(Down):وجه پایین را نود درجه جهت عقربه های ساعت بچرخانید.&#10;B(Back):وجه پایین را نود درجه جهت عقربه های ساعت بچرخانید.&#10;F(Front):وجه جلویی را نود درجه جهت عقربه های ساعت بچرخانید."
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"/>
+		<TextView
+			android:textColor="#000000"
+		android:id="@+id/tv3"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:text="نکته:' به معنای خلاف جهت عقربه های ساعت است.&#10;مثال:R':وجه راست را نود درجه به جهت خلاف عقربه های ساعت بچرخانید."
+		android:layout_marginTop="20sp"
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"/>
+	<ImageView
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_gravity="center_horizontal"
+		android:layout_marginBottom="10dp"
+		android:src="@drawable/harekat"/>
+		<TextView
+			android:textColor="#000000"
+		android:id="@+id/tv4"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:text="اجزای مکعب:"
+		android:gravity="center"
+		android:textSize="25sp"/>
+		<TextView
+			android:textColor="#000000"
+		android:id="@+id/tv5"
+		android:paddingStart="14dp"
+		android:paddingEnd="14dp"
+		android:layout_marginBottom="16dp"
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:text="قطعات مرکزی (Centers): این قطعات در وسط هر وجه قرار دارند و فقط یک رنگ دارند. این قطعات جایشان ثابت است و رنگ وجه را مشخص می‌کنند (مثلاً قطعه سفید همیشه روبروی قطعه زرد، آبی روبروی سبز و قرمز روبروی نارنجی قرار دارد).&#10;قطعات لبه‌ای (Edges): این قطعات بین دو قطعه مرکزی قرار دارند و دو رنگ دارند. در کل ۱۲ قطعه لبه‌ای داریم.&#10;قطعات گوشه‌ای (Corners): این قطعات در گوشه‌های مکعب قرار دارند و سه رنگ دارند. در کل ۸ قطعه گوشه‌ای داریم."/>
+
+	</LinearLayout>
+
+</ScrollView>
+
+</LinearLayout>
